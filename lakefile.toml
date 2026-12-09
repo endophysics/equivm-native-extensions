@@ -1,0 +1,15 @@
+name = "EquiVMNativeExtensions"
+defaultTargets = ["EquiVMNative"]
+
+[[require]]
+name = "EquiVM"
+git = "https://github.com/endophysics/EquiVM.git"
+rev = "0b08369d6c487d855aad0a6ad73b640d32ac1d0f"
+
+[[lean_lib]]
+name = "EquiVMNative"
+roots = ["EquiVMNative.TraceSyntax","EquiVMNative.ByteWindows","EquiVMNative.TraceLemmas","EquiVMNative.StorageFrames","EquiVMNative.StaticCode","EquiVMNative.CodeFreeStorage","EquiVMNative.MessageRollback","EquiVMNative.Create","EquiVMNative.Create2","EquiVMNative.CreationLemmas","EquiVMNative.LogObservation","EquiVMNative.VyperError","EquiVMNative.CursorFrame","EquiVMNative.OperationalCalls","EquiVMNative.ChildReply","EquiVMNative.CallOccurrence","EquiVMNative.ExactState","EquiVMNative.ForwardedCall"]
+
+[[lean_lib]]
+name = "EquiVMNativeTests"
+roots = ["EquiVMNativeTests.SelectedCallRegression"]
